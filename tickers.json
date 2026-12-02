@@ -2,7 +2,7 @@
   "_aciklama": "Veri toplayicinin izledigi semboller (Yahoo Finance kodlari). portfolio: her calistirmada tazelenir; benchmarks: endeks, kur ve karsilastirma; demo: ilk acilista gorunen ornek defterin hisseleri (portfolio gibi tazelenir); watch: arama ve hizli ekleme icin hazir veri (uc saatte bir). Yeni hisse eklemek icin ilgili listeye yazman yeterli; BIST hisseleri .IS ile biter.",
   "portfolio": [
     "PYPD", "SVRA", "CAPR", "GOSS", "VNDA", "IMUX",
-    "RXRX", "MRNA", "BNTX", "BEAM", "NTRA", "NTLA",
+    "RXRX", "MRNA", "BNTX", "BEAM", "NTRA", "NTLA", "EYPT",
     "NVDA", "PLTR", "AMAT", "CORZ", "LRCX", "RKLB", "ANT",
     "SEYKM.IS", "BRKSN.IS",
     "GARAN.IS", "AKBNK.IS", "YKBNK.IS", "ISCTR.IS", "EKGYO.IS", "TRGYO.IS",
